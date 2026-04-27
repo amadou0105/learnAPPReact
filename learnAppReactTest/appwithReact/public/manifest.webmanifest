@@ -1,0 +1,11 @@
+{
+  "name": "Learn App",
+  "short_name": "Learn",
+  "description": "Revision mobile inspiree de Quizlet avec flashcards, Learn, Test et IA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8e3d8",
+  "theme_color": "#0b0a09",
+  "orientation": "portrait",
+  "lang": "fr"
+}
